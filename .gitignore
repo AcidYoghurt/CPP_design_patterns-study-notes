@@ -1,0 +1,79 @@
+# ========================
+# Python bytecode
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================
+# Virtual environments
+# ========================
+.venv/
+venv/
+env/
+ENV/
+
+# ========================
+# Package / build artifacts
+# ========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ========================
+# Logs & runtime files
+# ========================
+*.log
+*.pid
+
+# ========================
+# Test / coverage
+# ========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Jupyter
+# ========================
+.ipynb_checkpoints/
+
+# ========================
+# Environment variables
+# ========================
+.env
+.env.*
+
+# ========================
+# mypy / pylint
+# ========================
+.mypy_cache/
+.pyre/
+.pylint.d/
+
+# ========================
+# C extensions
+# ========================
+*.so
+
+
+src/model/ocr/Tesseract-OCR/*
+src/Record/*
+
